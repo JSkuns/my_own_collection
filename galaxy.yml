@@ -1,0 +1,23 @@
+---
+namespace: my_own_namespace
+name: yandex_cloud_elk
+version: 1.0.0
+readme: README.md
+authors:
+  - Terekhin Vladimir
+description: Custom Ansible collection with module and role for file creation
+license:
+  - GPL-3.0-or-later
+tags:
+  - elk
+  - custom
+dependencies: {}
+repository: https://github.com/JSkuns/yandex_cloud_elk
+documentation: https://github.com/JSkuns/yandex_cloud_elk
+homepage: https://github.com/JSkuns/yandex_cloud_elk
+issues: https://github.com/JSkuns/yandex_cloud_elk/issues
+build_ignore:
+  - "*.tar.gz"
+  - ".git"
+  - "venv"
+  - "__pycache__"
